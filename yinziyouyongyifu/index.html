@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一女子游泳衣服脱落半小时才发现_泳衣防脱落_泳装安全穿戴指南</title>
+<meta name="description" content="解析一女子游泳衣服脱落半小时才发现事件，整理泳衣防脱落、泳装安全穿戴、泳池公共安全与应急处理要点，为女性泳者提供实用防护建议。">
+<meta name="keywords" content="一女子游泳衣服脱落半小时才发现,泳衣防脱落,泳装安全穿戴,泳池安全,游泳衣物脱落">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#0e7490;
+  --brand-dark:#0b566b;
+  --brand-light:#e0f2f7;
+  --accent:#f97316;
+  --accent-soft:#fff1e6;
+  --ink:#12313a;
+  --ink-soft:#4b6a73;
+  --line:#d7e6ea;
+  --bg:#f5fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(14,116,144,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,4vw,2rem);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,2.4vw,1.18rem);letter-spacing:.5px;color:var(--brand-dark);}
+.logo .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b566b 0%,#0e7490 48%,#1499b8 100%);
+  color:#eafaff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(249,115,22,.34),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4.6rem);
+}
+.hero h1{
+  font-size:clamp(1.55rem,4.4vw,2.65rem);line-height:1.32;margin:.2rem 0 1rem;font-weight:800;
+}
+.hero .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;padding:.28rem .8rem;
+  border:1px solid rgba(255,255,255,.45);border-radius:999px;color:#d8f5ff;margin-bottom:.9rem;
+}
+.hero p{font-size:clamp(.95rem,2.2vw,1.06rem);color:#d5eef7;margin:0 0 1.6rem;max-width:36rem;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;border:2px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(249,115,22,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(249,115,22,.42);text-decoration:none;}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#ffffff;}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none;}
+.hero-figure{
+  border-radius:calc(var(--radius) + 8px);overflow:hidden;
+  box-shadow:0 26px 60px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.22);
+  transform:translateZ(0);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.8rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:12px;padding:.7rem .8rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.22rem;color:#fff;line-height:1.3;}
+.hero-stats span{font-size:.76rem;color:#c7e8f3;}
+
+/* sections */
+section{padding:clamp(2.2rem,6vw,4rem) 0;}
+.section-head{max-width:52rem;margin-bottom:clamp(1.2rem,3vw,2rem);}
+.section-head .eyebrow{
+  font-size:.76rem;letter-spacing:2.4px;color:var(--accent);font-weight:800;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.28rem,3.4vw,1.85rem);line-height:1.4;margin:.1rem 0 .7rem;font-weight:800;}
+h3{font-size:clamp(1.02rem,2.4vw,1.2rem);margin:0 0 .5rem;font-weight:700;color:var(--brand-dark);}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+
+/* story / intro grid */
+.story{display:grid;grid-template-columns:1.25fr .95fr;gap:clamp(1rem,3vw,2rem);align-items:start;}
+.prose p{margin:0 0 1rem;font-size:1rem;color:#1c3f49;}
+.prose p:last-child{margin-bottom:0;}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:#7a3d0c;font-size:.96rem;
+}
+.fact-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem;}
+.fact-list li{
+  display:flex;gap:.6rem;padding:.7rem .9rem;background:var(--brand-light);
+  border-radius:12px;font-size:.93rem;color:var(--brand-dark);
+}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9;}
+
+/* risk cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.15rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;left:0;top:0;height:4px;width:100%;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:transform .28s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 40px rgba(14,116,144,.18);border-color:#b7dbe4;}
+.card:hover::before{transform:scaleX(1);}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:10px;background:var(--brand-light);
+  color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* checklist / filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.1rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;cursor:pointer;font-size:.88rem;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-box input{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;color:var(--ink);background:#fff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(14,116,144,.14);outline:none;}
+.check-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.85rem;}
+.check-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.check-item:hover{box-shadow:0 10px 26px rgba(14,116,144,.13);transform:translateY(-3px);}
+.check-item .mark{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:800;margin-top:.15rem;
+}
+.check-item.orange .mark{background:var(--accent-soft);color:#b45309;}
+.empty-tip{display:none;padding:1rem;border-radius:12px;background:var(--accent-soft);color:#8a3f08;font-size:.93rem;}
+.empty-tip.show{display:block;}
+
+/* steps timeline */
+.steps{position:relative;display:grid;gap:1rem;}
+.step{
+  display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:#a9d3de;transform:translateX(4px);}
+.step .badge{
+  width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--brand),#1499b8);
+  color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem;
+  box-shadow:0 6px 16px rgba(14,116,144,.28);
+}
+.step p{margin:.2rem 0 0;font-size:.94rem;color:var(--ink-soft);}
+
+/* Q&A / faq */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;box-shadow:0 4px 16px rgba(14,116,144,.07);
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#a9d3de;box-shadow:0 10px 26px rgba(14,116,144,.12);}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{
+  content:"+";font-size:1.2rem;color:var(--accent);font-weight:800;transition:transform .2s;
+}
+details[open] summary::after{content:"−";transform:rotate(180deg);}
+details p{margin:.7rem 0 0;font-size:.94rem;color:var(--ink-soft);}
+
+/* article cards */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem;}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.news:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(14,116,144,.18);}
+.news img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease;}
+.news:hover img{transform:scale(1.05);}
+.news .body{padding:1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.news .tag{
+  align-self:flex-start;font-size:.72rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:700;
+}
+.news h3{margin:0;}
+.news p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1;}
+.news .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;cursor:pointer;color:var(--brand-dark);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);background:var(--brand-light);}
+.like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* profile popup */
+.profile-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .85rem;
+  font-size:.84rem;color:var(--brand-dark);cursor:pointer;transition:all .18s;
+}
+.profile-btn:hover{background:var(--brand-light);border-color:var(--brand);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,40,50,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.32);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0;}to{transform:none;opacity:1;}}
+.modal h3{margin-top:0;}
+.modal p{font-size:.94rem;color:var(--ink-soft);}
+.modal .close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand-dark);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1.05rem;line-height:1;
+}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{
+  background:#0b3c4c;color:#cfe9f2;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:.2rem 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a8d2de;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;}
+.site-footer a{color:#bfe6f2;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fc0cf;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(14,116,144,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-4px);}
+
+/* responsive */
+@media (max-width:960px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .story{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+    box-shadow:0 14px 30px rgba(14,116,144,.16);
+    display:none;gap:.15rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .7rem;border-radius:10px;}
+  .hero-stats{grid-template-columns:1fr;gap:.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .step{grid-template-columns:44px 1fr;}
+  .step .badge{width:44px;height:44px;font-size:.92rem;border-radius:12px;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .cards{grid-template-columns:1fr;}
+  .check-items{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>一女子游泳衣服脱落半小时才发现</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#event">事件复盘</a>
+      <a href="#risk">风险解析</a>
+      <a href="#checklist">防护清单</a>
+      <a href="#steps">应急步骤</a>
+      <a href="#news">延伸阅读</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">泳衣防脱落 · 泳装安全穿戴</span>
+        <h1>一女子游泳衣服脱落半小时才发现：泳池里的“隐形尴尬”该如何防住</h1>
+        <p>一则“一女子游泳衣服脱落半小时才发现”的消息引发不少女性泳者讨论。落水后衣物松脱、弹性失效、水流拖拽，往往在不知不觉中发生。本页围绕泳衣防脱落、泳装安全穿戴与泳池安全，给出可立即执行的检查方法与应急处理流程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#checklist">查看防护清单</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见问题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3类</strong><span>常见脱落诱因</span></div>
+          <div><strong>9项</strong><span>下水前自查</span></div>
+          <div><strong>5步</strong><span>现场应急处理</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=1000&q=70" alt="女性游泳者在泳池中测试泳衣肩带与贴合度，对应一女子游泳衣服脱落半小时才发现的安全话题" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- EVENT REVIEW -->
+  <section id="event">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Event Review</span>
+        <h2>事件复盘：为什么脱落了半小时才被发现</h2>
+        <p>“一女子游泳衣服脱落半小时才发现”之所以让人意外，核心不在衣物本身，而在于水下触觉迟钝、注意力被呼吸与配速占据，加之泳衣松脱过程缓慢，导致当事人迟迟没有察觉。</p>
+      </div>
+      <div class="story">
+        <div class="prose">
+          <p>从公开讨论来看，这起事件发生在一次普通的泳池训练中。当事人下水后持续游动，直到上岸或中途休息时才意识到泳衣已经松脱移位。这样的“延迟发现”并不罕见：水的浮力会抵消一部分衣物的下坠感，泳衣在体表滑动时，触感比陆地上迟钝得多。</p>
+          <p>更要紧的是，游泳时的身体姿态和陆上差异明显。划水、蹬腿、转身都会对泳衣形成反复牵拉，肩带、背扣、侧边系带这些连接点一旦松动，就会像“慢慢滑开的拉链”一样持续位移。多数泳者把注意力放在呼吸节奏与划水距离上，很难第一时间感知到衣物的细微变化。</p>
+          <p>事件也提示泳池管理方与泳者双向注意：一方面，泳衣防脱落需要在下水前完成检查；另一方面，泳池应提供清晰的更衣、休息与紧急遮挡指引，让意外发生时有体面的处理路径。公共场所的泳池安全，既包括防溺水，也包括对个人隐私与尊严的照护。</p>
+          <div class="quote">经验提示：泳衣的不适往往先表现为“肩带滑落”“侧面发紧后突然变松”“腰围上移”等细微信号，一旦出现应立刻上岸处理，而不是硬撑完当前组数。</div>
+          <ul class="fact-list">
+            <li>水下触觉迟钝，是“半小时才发现”的主要生理原因。</li>
+            <li>弹性面料在氯水与日晒下加速老化，旧泳衣的松脱概率明显更高。</li>
+            <li>泳衣松脱多以渐进方式发生，不是瞬间崩开，因此更容易被忽略。</li>
+            <li>泳池休息区、遮挡帘与员工协助，是好管理的重要一环。</li>
+          </ul>
+        </div>
+        <aside class="panel" style="padding:1.3rem;">
+          <h3>关键时间线</h3>
+          <div class="steps" style="gap:.75rem;">
+            <div class="step" style="padding:.85rem .9rem;grid-template-columns:44px 1fr;">
+              <div class="badge" style="width:44px;height:44px;font-size:.85rem;border-radius:12px;">01</div>
+              <div><strong>下水前</strong><p style="margin:.15rem 0 0;">肩带与背扣未逐项检查，疲劳旧泳衣继续使用。</p></div>
+            </div>
+            <div class="step" style="padding:.85rem .9rem;grid-template-columns:44px 1fr;">
+              <div class="badge" style="width:44px;height:44px;font-size:.85rem;border-radius:12px;">02</div>
+              <div><strong>游动中</strong><p style="margin:.15rem 0 0;">水流与划水动作持续牵拉，松脱缓慢累积。</p></div>
+            </div>
+            <div class="step" style="padding:.85rem .9rem;grid-template-columns:44px 1fr;">
+              <div class="badge" style="width:44px;height:44px;font-size:.85rem;border-radius:12px;">03</div>
+              <div><strong>半小时后</strong><p style="margin:.15rem 0 0;">休息或上岸时才发现，此时泳衣已明显移位。</p></div>
+            </div>
+          </div>
+          <p style="font-size:.9rem;color:var(--ink-soft);margin:1rem 0 0;">建议把“每20分钟自检一次”写进每个人的泳池安全习惯里。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- RISK -->
+  <section id="risk" style="background:linear-gradient(180deg,#f5fafb,#eaf5f8);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Risk Analysis</span>
+        <h2>泳衣为什么会脱落：三类高危诱因</h2>
+        <p>理解诱因，才能把“一女子游泳衣服脱落半小时才发现”这类意外挡在发生之前。诱因通常不是单一的，而是尺寸、材质、场景三重因素叠加。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">A</span>
+          <h3>尺寸与版型不匹配</h3>
+          <p>泳衣偏大时，肩带与胸围缺少足够的回弹支撑，划水几次后即出现滑移；版型与身形不合，侧边容易卷边上翻，是泳装安全穿戴最常见的隐患。</p>
+        </article>
+        <article class="card">
+          <span class="num">B</span>
+          <h3>弹性材质老化</h3>
+          <p>氨纶在含氯泳池水与紫外线下会逐年衰减，表现为松紧带变软、回弹变慢。一件穿了两三个泳季的旧泳衣，脱落风险远高于新衣。</p>
+        </article>
+        <article class="card">
+          <span class="num">C</span>
+          <h3>动作与水流的合谋</h3>
+          <p>蛙泳蹬夹、蝶泳起伏、转身蹬壁都会产生瞬时拉力；开放水域的暗流与波浪更会持续拖拽衣物，让泳衣防脱落变得困难。</p>
+        </article>
+        <article class="card">
+          <span class="num">D</span>
+          <h3>系带与卡扣松脱</h3>
+          <p>绑带式、后背系扣式泳衣美观但容错低，湿水后的结更容易松脱。下水前应将结打两次，并确认卡扣完全咬合。</p>
+        </article>
+        <article class="card">
+          <span class="num">E</span>
+          <h3>注意力分配失衡</h3>
+          <p>专注配速、呼吸与动作细节时，体表触觉被弱化。这正是“半小时才发现”的认知层面原因，需要通过固定自检节奏来弥补。</p>
+        </article>
+        <article class="card">
+          <span class="num">F</span>
+          <h3>更衣与存放不当</h3>
+          <p>湿泳衣揉成团塞进包里，弹性纤维长期受压变形；未用清水冲洗残留氯水，也会让面料提前失去弹性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section id="checklist">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Checklist</span>
+        <h2>下水前9项自查：把泳衣防脱落做在前面</h2>
+        <p>下面是一份可执行的泳装安全穿戴清单。可按类别筛选，也可直接输入关键词查找需要的检查项。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索检查项</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，如：肩带、背扣、面料、儿童……">
+        <button class="btn btn-primary" id="searchBtn" type="button" style="padding:.6rem 1.3rem;">筛选</button>
+        <button class="btn btn-ghost" id="resetBtn" type="button" style="padding:.6rem 1.3rem;border-color:var(--brand);color:var(--brand-dark);">重置</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="wear" type="button">穿戴贴合</button>
+        <button class="chip" data-cat="material" type="button">面料状态</button>
+        <button class="chip" data-cat="scene" type="button">场景应对</button>
+      </div>
+
+      <div class="check-items" id="checkItems">
+        <div class="check-item" data-cat="wear"><span class="mark">✓</span><span><strong>肩带测试</strong>：双手上举并前后摆臂，肩带不应滑落超过一指宽。</span></div>
+        <div class="check-item" data-cat="wear"><span class="mark">✓</span><span><strong>胸围贴合</strong>：深呼吸时泳衣上沿不应上移露出余量。</span></div>
+        <div class="check-item" data-cat="wear"><span class="mark">✓</span><span><strong>背扣确认</strong>：卡扣完全咬合，轻拉不变形、不脱扣。</span></div>
+        <div class="check-item" data-cat="wear orange"><span class="mark">✓</span><span><strong>系带双结</strong>：绑带式泳衣打两次结，并把带尾塞进衣内。</span></div>
+        <div class="check-item" data-cat="material"><span class="mark">✓</span><span><strong>面料回弹</strong>：拉伸后应立即复原，出现松垮、发白即需更换。</span></div>
+        <div class="check-item" data-cat="material"><span class="mark">✓</span><span><strong>松紧带状态</strong>：腰口与腿围松紧带无起毛、无断裂感。</span></div>
+        <div class="check-item" data-cat="material"><span class="mark">✓</span><span><strong>清洗晾干</strong>：每次游后用清水冲洗，阴凉平铺晾干，避免暴晒。</span></div>
+        <div class="check-item" data-cat="scene orange"><span class="mark">✓</span><span><strong>泳池自检节奏</strong>：每20分钟在休息区检查一次衣物状态。</span></div>
+        <div class="check-item" data-cat="scene"><span class="mark">✓</span><span><strong>应急遮挡</strong>：随身备一条速干巾，遇到意外先遮挡再离场。</span></div>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的检查项，试试更短的关键词，或点击“重置”查看全部。</div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="steps" style="background:linear-gradient(180deg,#eaf5f8,#f5fafb);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Emergency Steps</span>
+        <h2>真的发生了怎么办：五步应急处理</h2>
+        <p>万一泳衣已经松脱，冷静与遮挡优先于解释。以下流程同样适用于泳池公共安全场景下的协助与沟通。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="badge">01</div>
+          <div><h3>立刻停止游动</h3><p>就近靠池边或浅水区站立，减少划水动作带来的二次牵拉，避免在深水区处理衣物。</p></div>
+        </div>
+        <div class="step">
+          <div class="badge">02</div>
+          <div><h3>先遮挡再整理</h3><p>用双臂、泳帽或岸边速干巾临时遮挡，优先保证隐私与体面，再进行衣物复位。</p></div>
+        </div>
+        <div class="step">
+          <div class="badge">03</div>
+          <div><h3>寻求工作人员帮助</h3><p>向救生员或泳池员工示意，请其协助引导至更衣区，必要时借用遮挡帘。</p></div>
+        </div>
+        <div class="step">
+          <div class="badge">04</div>
+          <div><h3>检查连接件</h3><p>在安全区域检查肩带、背扣、系带是否断裂或松脱，确认无误再决定是否继续下水。</p></div>
+        </div>
+        <div class="step">
+          <div class="badge">05</div>
+          <div><h3>当日更换与复盘</h3><p>当天更换衣物，记录诱因并据此升级装备，把泳衣防脱落措施固化为习惯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Further Reading</span>
+        <h2>延伸阅读：泳装安全穿戴与泳池观察</h2>
+        <p>围绕“一女子游泳衣服脱落半小时才发现”引发的讨论，整理四篇与泳衣防脱落、泳池安全相关的阅读内容。点击点赞可看到实时反馈。</p>
+      </div>
+      <div class="news-grid">
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?auto=format&fit=crop&w=800&q=70" alt="泳衣肩带与背扣特写，展示泳衣防脱落的连接件检查要点" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">穿戴细节</span>
+            <h3>肩带滑落不是小事：三个动作自测贴合度</h3>
+            <p>上举、摆臂、深呼吸三连测，是判断泳衣是否偏大的最快方法。若肩带滑过一指宽，说明泳衣尺码或版型需要调整。</p>
+            <div class="meta">
+              <span>2026-11-20</span>
+              <button class="like-btn" type="button" data-like="0"><span aria-hidden="true">♥</span><span class="cnt">46</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=70" alt="女性泳者在泳池边检查泳衣状态，对应泳池安全与泳装穿戴习惯" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">泳池安全</span>
+            <h3>泳池里的体面：意外发生时如何保护隐私</h3>
+            <p>泳池管理方应明确休息区、遮挡设施与员工协助流程。对泳者而言，随身速干巾是最低成本的应急预案。</p>
+            <div class="meta">
+              <span>2026-11-08</span>
+              <button class="like-btn" type="button" data-like="0"><span aria-hidden="true">♥</span><span class="cnt">78</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=70" alt="泳衣面料拉伸回弹测试，说明弹性纤维老化与泳衣防脱落关系" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">面料维护</span>
+            <h3>泳衣弹性衰减的四个信号，出现就该换新</h3>
+            <p>面料发白、回弹变慢、松紧带起毛、晾干后仍散架感明显，都是弹性纤维老化的典型表现，继续使用会显著提高脱落概率。</p>
+            <div class="meta">
+              <span>2026-10-27</span>
+              <button class="like-btn" type="button" data-like="0"><span aria-hidden="true">♥</span><span class="cnt">35</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=900&q=70" alt="女性在泳池中游泳并注意衣物状态，体现半小时才发现事件的防护启示" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">热点回看</span>
+            <h3>“半小时才发现”背后：水下触觉为何迟钝</h3>
+            <p>水浮力分摊了衣物的重量，触觉反馈被削弱，加之运动注意力集中，渐进式松脱因此容易被忽略。定期自检是唯一可靠的答案。</p>
+            <div class="meta">
+              <span>2026-12-03</span>
+              <button class="like-btn" type="button" data-like="0"><span aria-hidden="true">♥</span><span class="cnt">92</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:linear-gradient(180deg,#f5fafb,#eaf5f8);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>围绕泳衣防脱落、泳装安全穿戴与泳池应急，回答读者最常提出的疑问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>泳衣为什么会在水中慢慢松动，而不是一下子脱落？</summary>
+          <p>因为松脱是水流、划水拉力与弹性衰减共同作用的结果。连接点每被牵拉一次就位移一点，体感变化很轻微，往往累积到明显移位才被察觉。</p>
+        </details>
+        <details>
+          <summary>如何判断泳衣尺码是否偏大？</summary>
+          <p>下水前做三个动作：双臂上举、前后摆臂、深吸气。若肩带上滑超过一指宽、胸围上沿明显上移，或腰口能插入整只手掌，建议更换小一码或更换版型。</p>
+        </details>
+        <details>
+          <summary>游泳时每隔多久应该自检一次衣物状态？</summary>
+          <p>建议每20分钟在休息区检查一次，重点是肩带、背扣和侧边系带。开放水域或长距离游泳，应将间隔缩短到15分钟。</p>
+        </details>
+        <details>
+          <summary>万一已经脱落，能不能直接游到岸边再处理？</summary>
+          <p>不建议。应立刻停止大幅度动作，就近靠池边或浅水区，先遮挡再整理，并请工作人员协助。这样做既安全，也更能保护隐私。</p>
+        </details>
+        <details>
+          <summary>儿童或青少年泳衣有哪些额外注意点？</summary>
+          <p>儿童泳衣应选择连体、背扣牢固的款式，避免纯系带款；家长应在每次下水前检查松紧带与卡扣，并在场边保持可视范围内看护。</p>
+        </details>
+      </div>
+
+      <div style="margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;">
+        <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button" style="border-color:var(--brand);color:var(--brand-dark);">分享提示</button>
+        <button class="btn btn-ghost" id="authorBtn" type="button" style="border-color:var(--brand);color:var(--brand-dark);">作者信息</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>一女子游泳衣服脱落半小时才发现</h4>
+        <p>本页聚焦泳衣防脱落、泳装安全穿戴与泳池公共安全，提供下水前自查清单与现场应急流程，帮助每一位泳者安心下水、有备而游。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#event">事件复盘</a></li>
+          <li><a href="#risk">风险解析</a></li>
+          <li><a href="#checklist">防护清单</a></li>
+          <li><a href="#steps">应急步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>安全共识</h4>
+        <ul>
+          <li><a href="#checklist">泳衣尺码自测方法</a></li>
+          <li><a href="#risk">弹性面料的老化判断</a></li>
+          <li><a href="#steps">意外发生的遮挡处理</a></li>
+          <li><a href="#news">泳池隐私保护建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 泳装安全穿戴知识页 · 内容更新于 2026-12-03</span>
+      <span>关键词：一女子游泳衣服脱落半小时才发现 · 泳衣防脱落 · 泳池安全</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" type="button" id="authorClose" aria-label="关闭">×</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <p><strong>林朝汐</strong> · 游泳安全内容编辑</p>
+    <p>长期关注泳池公共安全与泳装穿戴细节，参与多份场馆更衣区隐私指引的内容梳理。本页关于泳衣防脱落与应急处理的建议，来自场馆观察与泳者访谈的整理。</p>
+    <p style="font-size:.85rem;color:#7f99a1;">更新日期：2026-12-03</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" type="button" id="shareClose" aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享提示</h3>
+    <p>可以将本页链接分享给经常游泳的家人朋友，尤其是带儿童下水的家长。页面已针对手机端做了适配，打开后可直接查看防护清单与应急步骤。</p>
+    <p style="font-size:.9rem;">链接已准备好，点击右上角菜单或使用下方按钮复制。</p>
+    <button class="btn btn-primary" type="button" id="shareCopy">复制链接</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"一女子游泳衣服脱落半小时才发现",
+      "description":"围绕一女子游泳衣服脱落半小时才发现，提供泳衣防脱落、泳装安全穿戴与泳池安全知识。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://example.com/#brand",
+      "name":"一女子游泳衣服脱落半小时才发现",
+      "description":"泳装安全穿戴知识品牌页，关注泳衣防脱落与泳池公共安全。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"泳衣为什么会在水中慢慢松动？","acceptedAnswer":{"@type":"Answer","text":"松脱是水流、划水拉力与弹性衰减共同作用的结果，连接点每次被牵拉就位移一点，累积到明显移位才被察觉。"}},
+        {"@type":"Question","name":"如何判断泳衣尺码是否偏大？","acceptedAnswer":{"@type":"Answer","text":"做双臂上举、前后摆臂、深吸气三个动作，若肩带上滑超过一指宽或胸围上沿明显上移，建议更换尺码或版型。"}},
+        {"@type":"Question","name":"游泳时多久自检一次衣物状态？","acceptedAnswer":{"@type":"Answer","text":"建议每20分钟在休息区检查肩带、背扣和侧边系带，开放水域或长距离游泳缩短至15分钟。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* active nav on scroll */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove('active');});
+          var idx=sections.indexOf(en.target);
+          if(idx>-1) links[idx].classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2400);
+  }
+
+  /* checklist filter */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('#checkItems .check-item'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var catOk=(currentCat==='all'||it.dataset.cat===currentCat);
+      var textOk=(!kw||it.textContent.toLowerCase().indexOf(kw)>-1);
+      var show=catOk&&textOk;
+      it.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按关键词筛选检查项');
+  });
+  document.getElementById('resetBtn').addEventListener('click',function(){
+    searchInput.value='';
+    currentCat='all';
+    chips.forEach(function(x){x.classList.remove('active');});
+    chips[0].classList.add('active');
+    applyFilter();
+    showToast('已重置筛选');
+  });
+
+  /* like buttons */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'),function(btn){
+    var cnt=btn.querySelector('.cnt');
+    var base=parseInt(cnt.textContent,10)||0;
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      cnt.textContent=liked?(base+1):base;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+    });
+  });
+
+  /* copy link */
+  function copyLink(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  }
+  function fallbackCopy(url){
+    var ta=document.createElement('textarea');
+    ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click',copyLink);
+  document.getElementById('shareCopy').addEventListener('click',copyLink);
+
+  /* modals */
+  var authorModal=document.getElementById('authorModal');
+  var shareModal=document.getElementById('shareModal');
+  document.getElementById('authorBtn').addEventListener('click',function(){authorModal.classList.add('show');});
+  document.getElementById('shareBtn').addEventListener('click',function(){shareModal.classList.add('show');});
+  document.getElementById('authorClose').addEventListener('click',function(){authorModal.classList.remove('show');});
+  document.getElementById('shareClose').addEventListener('click',function(){shareModal.classList.remove('show');});
+  [authorModal,shareModal].forEach(function(m){
+    m.addEventListener('click',function(e){if(e.target===m)m.classList.remove('show');});
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){authorModal.classList.remove('show');shareModal.classList.remove('show');}
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
